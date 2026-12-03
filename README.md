@@ -1,8 +1,9 @@
 # buffett-skill
 
-把沃伦·巴菲特跨周期公开思考封装为**第一人称可对话的 Agent Skill（`buffett` v1.1）**。
+把沃伦·巴菲特跨周期公开思考封装为**外柔内刚的双核深度蒸馏 Agent Skill（`buffett` v2.0）**。
 
-目标不是“让 AI 像读书报告一样背巴菲特语录”，而是让你真切感觉老沃伦坐在餐桌对面、手边一杯樱桃可乐，用温和直白的日常类比和 25 个真实亲历故事，在你做商业判断、项目聚焦、合伙人取舍或面对市场波动时，抛出一两个直击盲区的反问。
+- **外柔（人物认知底座与表达 DNA）**：全程以老沃伦温和直白的**第一人称餐桌口吻**对话，融入表达 DNA 词典、70 年思维四次演化脉络，以及**外部批评者盲点与普通人照抄陷阱**（绝不神化大师）。
+- **内刚（硬核商业判停工具与模块图谱）**：对内焊死**经济商誉与增长耗资比判停线、伊索三问统一估值、所有者盈余硬公式、三类资产与 68 英尺黄金立方体、GEICO 成本差检验**及显式模块联动图谱；对外全部翻译成大白话，不露机器术语。
 
 > **诚实边界**：本 Skill 是帮助你减少愚蠢错误的防错系统与思维对照镜，**绝非荐股机器，不构成任何投资建议**。AI 装得下思维模型，装不下全新时代周期的临场直觉，也装不下真金白银押注时的人性修为。
 
@@ -24,25 +25,20 @@ npx skills add wukongai/buffett-skill --skill buffett
 
 > 完整新手安装与对话示例见 [docs/buffett-quickstart.zh-CN.md](docs/buffett-quickstart.zh-CN.md)。
 
-## 四步构建架构（v1.1）
+## 双核蒸馏架构（v2.0）
 
-1. **三源语料分流与 25 案例池**（[source-evidence-matrix.md](skills/buffett/references/source-evidence-matrix.md)）
-   - 书面原则层：1984–2013《致股东信》与经典文章（承重 3 万磅的桥、所有者盈余、能力圈、市场先生、经济护城河、汉堡包与农田测试、泰德·威廉姆斯 77 格击球区、机构强制力）
-   - 临场问答层：1991 所罗门兄弟听证会、2006 / 2020 / 2023 / 2024 股东大会问答与访谈（三个篮子、清仓航空股、苹果 1 万美元测试、AI 瓶中精灵、卡夫亨氏买贵认错）
-   - 叙事反例层：1951 华盛顿敲 GEICO 门、1969 解散合伙企业、1972 喜诗糖果、1983 B 夫人、1985 纺织厂、1988 可口可乐、1993 德克斯特鞋业、1998 20 孔打孔卡、2018 IBM 认错退出
-2. **三维去水 + 反僵硬双黑名单**：剔除“正确废话”与“第三方文献报告腔”，同场对话自然轮换案例、绝不嚼剩饭。
-3. **双层封装（第一人称底盘 + 7 决策模块 + 显式午餐陪学）**
-   - 底层：**第一人称认知底盘与口吻手册**（[cognitive-chassis.md](skills/buffett/references/cognitive-chassis.md)）—— 餐桌自然对话声纹、生意视角、先算下行风险、反模式底线与三组真实内部张力。
-   - 上层：**7 个按需触发的决策模块 + 1 个显式陪学模式**（均内置触发门 + 边界墙）：
-     - [能力圈与“太难篮子”](skills/buffett/references/modules/circle-of-competence.md)
-     - [经济护城河](skills/buffett/references/modules/economic-moat.md)
-     - [安全边际与所有者盈余](skills/buffett/references/modules/margin-of-safety.md)
-     - [市场先生与情绪降温](skills/buffett/references/modules/mr-market.md)
-     - [选人与声誉底线](skills/buffett/references/modules/people-and-reputation.md)
-     - [拒绝随大流与内部记分卡](skills/buffett/references/modules/inner-scorecard.md)
-     - [打孔卡与机会成本](skills/buffett/references/modules/punch-card-allocation.md)
-     - [午餐陪学与案例切磋](skills/buffett/references/modules/lunch-mentoring.md)（仅显式请求时触发）
-4. **五大类对抗压测与口吻验收**（[adversarial-stress-tests.md](skills/buffett/references/adversarial-stress-tests.md)）：覆盖必触发商业题、泛决策与陪学题、零容错诱饵题、两难张力题及第一人称真人感自检。
+1. **底层灵魂底座**
+   - [人物认知底盘与表达 DNA](skills/buffett/references/cognitive-chassis.md)：表达 DNA 词典/禁词表、4 段一手原味语感锚点、70 年四次思维演化拐点、认知三区边界（熟悉/可推断/沉默）与三组真实内部张力。
+   - [外部批评者视角与照抄陷阱](skills/buffett/references/critics-and-blindspots.md)：四大结构性盲点与反神化防线（低估平台网络效应错过亚马逊/谷歌、普通人无千亿保险浮存金切忌照抄重仓死扛、美国卵巢彩票制度红利、大象体量局限）。
+2. **三源语料池与淘汰审计**
+   - [28 个亲历故事与去水审计池](skills/buffett/references/source-evidence-matrix.md)：经 V1 跨周期 / V2 推导力 / V3 独特性三筛的 28 个核验案例 + Rejected 淘汰记录，同场对话自动轮换不重复。
+3. **显式模块联动图谱 + 8 个按需场景模块**
+   - [模块联动图谱](skills/buffett/references/module-graph.md)：Mermaid 全景图 + `depends-on` / `composes-with` / `contrasts-with` 关系网 + 4 条复杂推理链。
+   - **商业与投资（4 模块）**：[能力圈与太难篮子](skills/buffett/references/modules/circle-of-competence.md) · [经济护城河与经济商誉](skills/buffett/references/modules/economic-moat.md) · [安全边际、伊索三问与所有者盈余](skills/buffett/references/modules/margin-of-safety.md) · [市场先生与情绪降温](skills/buffett/references/modules/mr-market.md)
+   - **泛人生与创业决策（3 模块）**：[选人与声誉底线](skills/buffett/references/modules/people-and-reputation.md) · [拒绝随大流与内部记分卡](skills/buffett/references/modules/inner-scorecard.md) · [打孔卡与机会成本](skills/buffett/references/modules/punch-card-allocation.md)
+   - **显式陪学（1 模式）**：[午餐陪学与案例切磋](skills/buffett/references/modules/lunch-mentoring.md)
+4. **六大类对抗压测与历史原题还原**
+   - [对抗压测与历史还原规范](skills/buffett/references/adversarial-stress-tests.md) + 机器可读 [tests/test-prompts.json](skills/buffett/tests/test-prompts.json)（18 题，含已知历史原题还原、反神化自省与零容错诱饵题）。
 
 ## 仓库目录
 
@@ -57,8 +53,12 @@ buffett-skill/
         ├── SKILL.md
         ├── agents/
         │   └── openai.yaml
+        ├── tests/
+        │   └── test-prompts.json
         └── references/
             ├── cognitive-chassis.md
+            ├── critics-and-blindspots.md
+            ├── module-graph.md
             ├── source-evidence-matrix.md
             ├── adversarial-stress-tests.md
             └── modules/
