@@ -6,12 +6,12 @@
 
 ```mermaid
 flowchart LR
-  COC["能力圈与太难篮子"] -->|depends-on| MOAT["经济护城河"]
-  COC -->|depends-on| MOS["安全边际与所有者盈余"]
+  MOAT["经济护城河"] -->|depends-on| COC["能力圈与太难篮子"]
+  MOS["安全边际与所有者盈余"] -->|depends-on| COC
   MOAT -->|composes-with| MOS
   MOAT -.->|contrasts-with| CRIT["批评者视角与照抄陷阱"]
   MOS -.->|contrasts-with| MRM["市场先生与情绪降温"]
-  MOAT -->|depends-on| MRM
+  MRM -->|depends-on| MOAT
   PPL["选人与声誉底线"] -->|composes-with| COC
   PPL -->|composes-with| MOAT
   INS["拒绝随大流与内部记分卡"] -->|composes-with| COC

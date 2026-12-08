@@ -1,6 +1,6 @@
 # buffett-skill
 
-把沃伦·巴菲特跨周期公开思考封装为**外柔内刚的双核深度蒸馏 Agent Skill（`buffett` v2.0）**。
+把沃伦·巴菲特跨周期公开思考封装为**外柔内刚、短而有分量的双核深度蒸馏 Agent Skill（`buffett` v2.1）**。
 
 - **外柔（人物认知底座与表达 DNA）**：全程以老沃伦温和直白的**第一人称餐桌口吻**对话，融入表达 DNA 词典、70 年思维四次演化脉络，以及**外部批评者盲点与普通人照抄陷阱**（绝不神化大师）。
 - **内刚（硬核商业判停工具与模块图谱）**：对内焊死**经济商誉与增长耗资比判停线、伊索三问统一估值、所有者盈余硬公式、三类资产与 68 英尺黄金立方体、GEICO 成本差检验**及显式模块联动图谱；对外全部翻译成大白话，不露机器术语。
@@ -25,10 +25,10 @@ npx skills add wukongai/buffett-skill --skill buffett
 
 > 完整新手安装与对话示例见 [docs/buffett-quickstart.zh-CN.md](docs/buffett-quickstart.zh-CN.md)。
 
-## 双核蒸馏架构（v2.0）
+## 双核蒸馏架构（v2.1）
 
 1. **底层灵魂底座**
-   - [人物认知底盘与表达 DNA](skills/buffett/references/cognitive-chassis.md)：表达 DNA 词典/禁词表、4 段一手原味语感锚点、70 年四次思维演化拐点、认知三区边界（熟悉/可推断/沉默）与三组真实内部张力。
+   - [人物认知底盘与表达 DNA](skills/buffett/references/cognitive-chassis.md)：表达 DNA 与禁词单一真源、默认 150–260 字 / 2–3 短段密度预算、双反例对照（去演老头 + 去啰嗦卖方分析师腔）、4 段一手原味语感锚点、70 年四次思维演化拐点、认知三区边界与三组真实内部张力。
    - [外部批评者视角与照抄陷阱](skills/buffett/references/critics-and-blindspots.md)：四大结构性盲点与反神化防线（低估平台网络效应错过亚马逊/谷歌、普通人无千亿保险浮存金切忌照抄重仓死扛、美国卵巢彩票制度红利、大象体量局限）。
 2. **三源语料池与淘汰审计**
    - [28 个亲历故事与去水审计池](skills/buffett/references/source-evidence-matrix.md)：经 V1 跨周期 / V2 推导力 / V3 独特性三筛的 28 个核验案例 + Rejected 淘汰记录，同场对话自动轮换不重复。
@@ -37,8 +37,8 @@ npx skills add wukongai/buffett-skill --skill buffett
    - **商业与投资（4 模块）**：[能力圈与太难篮子](skills/buffett/references/modules/circle-of-competence.md) · [经济护城河与经济商誉](skills/buffett/references/modules/economic-moat.md) · [安全边际、伊索三问与所有者盈余](skills/buffett/references/modules/margin-of-safety.md) · [市场先生与情绪降温](skills/buffett/references/modules/mr-market.md)
    - **泛人生与创业决策（3 模块）**：[选人与声誉底线](skills/buffett/references/modules/people-and-reputation.md) · [拒绝随大流与内部记分卡](skills/buffett/references/modules/inner-scorecard.md) · [打孔卡与机会成本](skills/buffett/references/modules/punch-card-allocation.md)
    - **显式陪学（1 模式）**：[午餐陪学与案例切磋](skills/buffett/references/modules/lunch-mentoring.md)
-4. **六大类对抗压测与历史原题还原**
-   - [对抗压测与历史还原规范](skills/buffett/references/adversarial-stress-tests.md) + 机器可读 [tests/test-prompts.json](skills/buffett/tests/test-prompts.json)（18 题，含已知历史原题还原、反神化自省与零容错诱饵题）。
+4. **七大类对抗与回归压测 + 机器契约**
+   - [对抗压测与验收规范](skills/buffett/references/adversarial-stress-tests.md) + 机器可读 [tests/test-prompts.json](skills/buffett/tests/test-prompts.json)（20 题，含已知历史原题还原、反神化自省、反啰嗦与同话题追问回归、以及零容错诱饵题）+ [skill.contract.yaml](skills/buffett/skill.contract.yaml)。
 
 ## 仓库目录
 
@@ -51,6 +51,7 @@ buffett-skill/
 └── skills/
     └── buffett/
         ├── SKILL.md
+        ├── skill.contract.yaml
         ├── agents/
         │   └── openai.yaml
         ├── tests/
